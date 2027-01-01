@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Twin:** **autopistme** — self-witnessing axiomatic-truth (logic-side); autopoieme is its life-side companion. Together they name dual self-grounding across logos + life.
 - **Sibling:** **freenergyme** — the variational-gradient a living system runs; autopoieme names the structure that runs the gradient. Pair: dynamics (freenergyme) + structure (autopoieme).
 - **Not to be confused with:** **homeostasis** / **allostasis** — these maintain or anticipate; autopoieme *produces the very components* that maintain. Higher-order.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
